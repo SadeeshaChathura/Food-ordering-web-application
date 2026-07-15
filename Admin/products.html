@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Admin Dashboard</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+      integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="products.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/332a215f17.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+
+    <!-- navbar -->
+    <div class="home" id="home">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <nav class="navbar navbar-expand-xl navbar-light bg-light">
+                <a href="#" class="navbar-brand">
+                  <i class="fas fa-chart-line fa-3x nav-icon"></i>
+                  <h1 class="main-title mb-0">Dashboard</h1>
+                </a>
+                <button
+                  class="navbar-toggler ml-auto mr-0"
+                  type="button"
+                  data-toggle="collapse"
+                  data-target="#myNav"
+                  aria-controls="myNav"
+                  aria-expanded="false"
+                  aria-label="toggle navigation"
+                >
+                  <span class="bars"><i class="fas fa-bars"></i></span>
+                </button>
+                <div class="collapse navbar-collapse" id="myNav">
+                  <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                      <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                      <span class="sr-only">(current)</span>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a
+                        href=""
+                        class="nav-link dropdown-toggle"
+                        id="navbarDropdown"
+                        role="button"
+                        data-toggle="dropdown"
+                        aria-haspopup="true"
+                        aria-expanded="false">Reports</a>
+                      <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a href="" class="dropdown-item">Sales Report</a>
+                       </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href=""class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                      <a href=""class="nav-link">Categories</a>
+                  </li>
+                    <li class="nav-item">
+                        <a href=""class="nav-link">Payments</a>
+                    </li>
+                    <li class="nav-item">
+                      <a href=""class="nav-link">Reviews</a>
+                  </li>
+                    <li class="nav-item dropdown">
+                        <a href=""class="nav-link dropdown-toggle"id="navbarDropdown"role="button"data-toggle="dropdown"aria-haspopup="true" aria-expanded="false">Account</a> 
+                        <div class="dropdown-menu"aria-labelledby="navbarDropdown">
+                            <a href=""class="dropdown-item fas fa-cogs">  Settings</a>
+                            <a href=""class="dropdown-item fas fa-sign-out-alt">  Logout</a>
+                        </div>               
+                        </li>
+                  </ul>
+               </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!---End of the Navbar--->
+
+
+      <!-- products table -->
+      <button class="btn-add fas fa-plus">  Add New</button>
+      <div class="search">
+        <input class="srch" type="search" name="" placeholder="Type to Search">
+        <a href="#"><button class="btn4">Search</button></a>
+    </div>
+
+
+
+      <section class="mt-5">
+        <div class="container">
+            <div class="cart" style="background: white;">
+            <div class="table-responsive">
+                <table class="table  mb-2">
+                    <thead style="background: #002ca5cc;">
+                        <tr>
+                            <th scope="col"class="text-white">Product ID</th>
+                            <th scope="col"class="text-white">Name</th>
+                            <th scope="col"class="text-white">Action</th>
+                            <th scope="col"class="text-white">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td><span>CF-1234</span></td>
+                          <td>
+                            <span>Chicken Fried Rice</span>
+                        </td>
+                         <td>
+                            <!-- popup -->
+                                     
+                            <div class="modal fade" id="myModal">
+                                <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    
+                                    <div class="modal-body">
+                                    this is body
+                                    </div>
+                                
+                                </div>
+                                </div>
+                            </div>
+                        
+                            <button class="btn-view">
+                            <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                            </button>
+                             <!-- end of popup -->
+                            <button class="btn-confirm">Confirm</button>
+                            <button class="btn-cancel">Cancel</button>
+                          </td>
+                          <td><span>Available</span></td>
+                        </tr>
+                        <!----------------->
+                        <tr>
+                            <td><span>CF-3256</span></td>
+                              <td>
+                                <span>Pasta</span>
+                            </td>
+                             <td>
+                        <!-- popup -->
+                                     
+                            <div class="modal fade" id="myModal">
+                                <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    
+                                    <div class="modal-body">
+                                    this is body
+                                    </div>
+                                
+                                </div>
+                                </div>
+                            </div>
+                        
+                            <button class="btn-view">
+                            <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                            </button>
+                             <!-- end of popup -->
+                                <button class="btn-confirm">Confirm</button>
+                                <button class="btn-cancel">Cancel</button>
+                              </td>
+                              <td><span>Available</span></td>
+                            </tr>
+                            <!----------------->
+                            <tr>
+                            <td><span>CF-2545</span></td>
+                              <td>
+                                <span>Chicken NasiGoreng</span>
+                            </td>
+                             <td>
+                           <!-- popup -->
+                                     
+                            <div class="modal fade" id="myModal">
+                                <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    
+                                    <div class="modal-body">
+                                    this is body
+                                    </div>
+                                
+                                </div>
+                                </div>
+                            </div>
+                        
+                            <button class="btn-view">
+                            <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                            </button>
+                             <!-- end of popup -->
+                                <button class="btn-confirm">Confirm</button>
+                                <button class="btn-cancel">Cancel</button>
+                              </td>
+                              <td><span>Available</span></td>
+                            </tr>
+                            <!----------------->
+                            <tr>
+                                <td><span>CF-4578</span></td>
+                                  <td>
+                                    <span>Chicken Noodles</span>
+                                </td>
+                                 <td>
+                             <!-- popup -->
+                                     
+                            <div class="modal fade" id="myModal">
+                                <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    
+                                    <div class="modal-body">
+                                    this is body
+                                    </div>
+                                
+                                </div>
+                                </div>
+                            </div>
+                        
+                            <button class="btn-view">
+                            <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                            </button>
+                             <!-- end of popup -->
+                                    <button class="btn-confirm">Confirm</button>
+                                    <button class="btn-cancel">Cancel</button>
+                                  </td>
+                                  <td><span>Available</span></td>
+                                </tr>
+                                <!----------------->
+                                <tr>
+                                    <td><span>CF-1234</span></td>
+                                      <td>
+                                        <span>BBQ</span>
+                                    </td>
+                                     <td>
+                             <!-- popup -->
+                                     
+                            <div class="modal fade" id="myModal">
+                                <div class="modal-dialog modal-sm">
+                                <div class="modal-content">
+                                    
+                                    <div class="modal-body">
+                                    this is body
+                                    </div>
+                                
+                                </div>
+                                </div>
+                            </div>
+                        
+                            <button class="btn-view">
+                            <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                            </button>
+                             <!-- end of popup -->
+                                          <button class="btn-confirm">Confirm</button>
+                                          <button class="btn-cancel">Cancel</button>
+                                          
+                                      </td>
+                                      <td><span>Available</span></td>
+                                    </tr>
+                                    <!----------------->
+
+                                    <tr>
+                                        <td><span>CF-5754</span></td>
+                                          <td>
+                                            <span>Kottu</span>
+                                        </td>
+                                         <td>
+                                 <!-- popup -->
+                                         
+                                <div class="modal fade" id="myModal">
+                                    <div class="modal-dialog modal-sm">
+                                    <div class="modal-content">
+                                        
+                                        <div class="modal-body">
+                                        this is body
+                                        </div>
+                                    
+                                    </div>
+                                    </div>
+                                </div>
+                            
+                                <button class="btn-view">
+                                <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                                </button>
+                                 <!-- end of popup -->
+                                              <button class="btn-confirm">Confirm</button>
+                                              <button class="btn-cancel">Cancel</button>
+                                              
+                                          </td>
+                                          <td><span>Available</span></td>
+                                        </tr>
+                                        <!----------------->
+
+                                        <tr>
+                                            <td><span>CF-7851</span></td>
+                                              <td>
+                                                <span>Faluda</span>
+                                            </td>
+                                             <td>
+                                     <!-- popup -->
+                                             
+                                    <div class="modal fade" id="myModal">
+                                        <div class="modal-dialog modal-sm">
+                                        <div class="modal-content">
+                                            
+                                            <div class="modal-body">
+                                            this is body
+                                            </div>
+                                        
+                                        </div>
+                                        </div>
+                                    </div>
+                                
+                                    <button class="btn-view">
+                                    <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                                    </button>
+                                     <!-- end of popup -->
+                                                  <button class="btn-confirm">Confirm</button>
+                                                  <button class="btn-cancel">Cancel</button>
+                                                  
+                                              </td>
+                                              <td><span>Available</span></td>
+                                            </tr>
+                                            <!----------------->
+                                            <tr>
+                                                <td><span>CF-8978</span></td>
+                                                  <td>
+                                                    <span>Coca Cola</span>
+                                                </td>
+                                                 <td>
+                                         <!-- popup -->
+                                                 
+                                        <div class="modal fade" id="myModal">
+                                            <div class="modal-dialog modal-sm">
+                                            <div class="modal-content">
+                                                
+                                                <div class="modal-body">
+                                                this is body
+                                                </div>
+                                            
+                                            </div>
+                                            </div>
+                                        </div>
+                                    
+                                        <button class="btn-view">
+                                        <a href="#" data-toggle="modal" data-target="#myModal" class="btn-view">View</a>
+                                        </button>
+                                         <!-- end of popup -->
+                                                      <button class="btn-confirm">Confirm</button>
+                                                      <button class="btn-cancel">Cancel</button>
+                                                      
+                                                  </td>
+                                                  <td><span>Available</span></td>
+                                                </tr>
+                                                <!----------------->
+  
+                      </tbody>
+                </table>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end of products table -->
+
+
+
+
+
+
+
+
+       <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script
+    src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"
+  ></script>
+  <!------->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@2.8.0"></script>
+  <!------Line chart------>
+  <!-- <script src="dashboard.js"></script> -->
+  <!-- <script src="bar.js"></script>
+  <script src="pie.js"></script> -->
+ 
+</body>
+</html>
